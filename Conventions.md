@@ -5,6 +5,7 @@
 - Hotfix = Follows Dev, used to take hotfixes and can be merged to master once tested
 
 ## Temporary branches
+ticketNr = XXXX
 - Feature, FE_[ticketNr]
 - Fix, FI_[ticketNr]
 - Hotfix, HF_[ticketNr]
