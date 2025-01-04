@@ -6,10 +6,11 @@
 
 ## Temporary branches
 ticketNr = XXXX
-- Feature, FE_[ticketNr]
-- Fix, FI_[ticketNr]
-- Hotfix, HF_[ticketNr]
-- Test, TE_[ticketNr]
+- Feature, fe_[ticketNr]
+- Fix, fi_[ticketNr]
+- Hotfix, hf_[ticketNr]
+- Test, te_[ticketNr]
+- Repo, re_[ticketNr]
 
 # Commits
 Each commit is prefixed with _This commit will_.
