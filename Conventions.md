@@ -16,3 +16,11 @@ Semicolons are used to saperate multiple updates of a commit and a notes can
 Eg:
 This commit will update the div = update the div
 update the foo; fix bar # instance was broken
+
+# Tickets
+- Each issues starts with a method
+  - Create
+  - Setup
+  - Refactor
+  - Remove
+  - Research
