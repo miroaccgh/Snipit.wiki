@@ -1,0 +1,18 @@
+# Branches
+## Contineus branches
+- Stable = Once Master is stable, it can be merged with this branch for deployement
+- Master = Head of all branches, for daily commits
+- Hotfix = Follows Master, used to take hotfixes and can be merged to master once tested
+
+## Temporary branches
+- Feature, FE_[ticketNr]
+- Fix, FI_[ticketNr]
+- Hotfix, HF_[ticketNr]
+- Test, TE_[ticketNr]
+
+# Commits
+Each commit is prefixed with _This commit will_.
+Semicolons are used to saperate multiple updates of a commit and a notes can 
+Eg:
+This commit will update the div = update the div
+update the foo; fix bar # instance was broken
