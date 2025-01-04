@@ -1,8 +1,8 @@
 # Branches
 ## Contineus branches
-- Stable = Once Master is stable, it can be merged with this branch for deployement
-- Master = Head of all branches, for daily commits
-- Hotfix = Follows Master, used to take hotfixes and can be merged to master once tested
+- Master = Once Dev is stable, it can be merged with this branch for deployement
+- Dev = Head of all branches, for daily commits
+- Hotfix = Follows Dev, used to take hotfixes and can be merged to master once tested
 
 ## Temporary branches
 - Feature, FE_[ticketNr]
